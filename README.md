@@ -1,7 +1,5 @@
 # Web Engineer Assessment
 
-[![Node Version](https://img.shields.io/badge/node-18.x-green)](https://nodejs.org/)
-[![Build Status](https://img.shields.io/badge/build-passing-brightgreen)]()
 
 ## Overview
 
@@ -50,6 +48,8 @@ npm install
 yarn install
 ```
 
-# Start development server
+## Start development server / Running the Project
 
+```bash
 npm run dev
+```
